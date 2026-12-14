@@ -1,2 +1,2 @@
-cryptography==45.0.6
+cryptography==51.0.1
 paho-mqtt==2.2.0
